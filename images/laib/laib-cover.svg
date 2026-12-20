@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">LA’IB AI project cover</title>
+<desc id="desc">Dark project cover for LA’IB AI highlighting its first-place Nashathon Sports Hackathon award.</desc>
+<rect width="1600" height="900" fill="#0B0F19"/>
+<circle cx="1360" cy="170" r="210" fill="#C4F82A" opacity=".08"/>
+<circle cx="180" cy="790" r="270" fill="#C4F82A" opacity=".05"/>
+<g transform="translate(120 120)">
+  <rect width="116" height="116" rx="30" fill="#111827" stroke="#C4F82A" stroke-width="3"/>
+  <path d="M26 26h34v58h58v34H26z" fill="#C4F82A"/>
+  <circle cx="94" cy="38" r="18" fill="#C4F82A"/>
+</g>
+<text x="120" y="390" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="118" font-weight="800">LA’IB AI</text>
+<text x="126" y="470" fill="#C4F82A" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700">Generative AI-Powered Interactive Platform</text>
+<line x1="126" y1="535" x2="690" y2="535" stroke="#2C3545" stroke-width="3"/>
+<text x="126" y="610" fill="#C8D0DC" font-family="Inter,Arial,sans-serif" font-size="32">Nashathon Sports Hackathon 2026</text>
+<rect x="126" y="660" width="330" height="74" rx="37" fill="#C4F82A"/>
+<text x="291" y="708" text-anchor="middle" fill="#0B0F19" font-family="Inter,Arial,sans-serif" font-size="28" font-weight="800">1st Place Winner</text>
+<g opacity=".9">
+  <path d="M1110 290h180v300h-180z" fill="none" stroke="#C4F82A" stroke-width="18"/>
+  <circle cx="1340" cy="335" r="58" fill="#C4F82A"/>
+  <path d="M1010 600h390" stroke="#C4F82A" stroke-width="18" stroke-linecap="round"/>
+</g>
+</svg>
