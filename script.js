@@ -20,7 +20,7 @@ const translations = {
         role: "AI Engineer",
 
         heroDescription:
-        "Artificial Intelligence graduate with hands-on experience in machine learning, generative AI, retrieval-augmented generation (RAG), computer vision, and agentic AI, building practical AI applications and intelligent workflows.",
+        "Artificial Intelligence graduate with First Class Honors and hands-on experience across machine learning, generative AI, RAG, computer vision, and agentic AI. Completed the SDA Agentic AI Engineering Bootcamp and won First Place at the Nashathon Sports Hackathon with LA’IB AI.",
 
         viewProjects: "View Projects",
 
@@ -45,6 +45,7 @@ const translations = {
         navHome: "Home",
         navAbout: "About",
         navProjects: "Projects",
+        navAwards: "Awards",
         navSkills: "Skills",
         navContact: "Contact",
 
@@ -54,16 +55,16 @@ const translations = {
             "An overview of my academic background, technical experience, and career focus.",
 
         aboutHeadline:
-        "Building practical AI systems from intelligent models to real applications",
+        "Building practical AI systems with measurable impact",
 
         aboutParagraphOne:
-        "Artificial Intelligence graduate from the University of Hail with First Class Honors and a GPA of 3.907 / 4.00. My hands-on experience spans machine learning, generative AI, natural language processing, computer vision, retrieval-augmented generation (RAG), agentic AI, and practical AI application development.",
+        "Artificial Intelligence graduate from the University of Hail with First Class Honors and a GPA of 3.907 / 4.00. My hands-on experience spans machine learning, generative AI, NLP, computer vision, RAG, agentic AI, backend integration, and practical AI application development.",
         aboutParagraphTwo:
-        "My portfolio includes RAGOps Agent, a multi-agent system for monitoring and improving RAG retrieval quality; an AI-based hospital crisis training platform; an AI-powered plant care system; and an IoT-enabled smart traffic monitoring dashboard. Through these projects, I have developed experience in retrieval evaluation, intelligent workflows, backend integration, data-driven problem solving, and collaborative AI system development.",
+        "I completed the SDA Agentic AI Engineering Bootcamp and co-developed RAGOps Agent for retrieval evaluation and optimization. In December 2026, LA’IB AI won First Place among 26 competing projects at the Nashathon Sports Hackathon. My portfolio also includes CrisisTrainer and Green Care Platform, covering RAG, computer vision, intelligent workflows, and AI-enabled backend systems.",
         careerFocusLabel: "Career Focus",
 
         careerFocusValue:
-        "AI Engineering, Machine Learning, RAG, and Agentic AI",
+        "AI Engineering, Generative AI, RAG, and Agentic AI",
         degreeLabel: "Degree",
         degreeValue: "Bachelor of Artificial Intelligence",
 
@@ -99,7 +100,28 @@ const translations = {
         projectsTitle: "Featured Projects",
 
         projectsSubtitle:
-        "A selection of AI, agentic AI, machine learning, backend development, RAG, and IoT projects completed through academic work, cooperative training, and professional programs.",
+        "Selected AI projects spanning generative AI, agentic AI, retrieval systems, computer vision, backend development, and award-winning hackathon work.",
+
+        laibType:
+            "Nashathon Hackathon Project",
+
+        laibSubtitle:
+            "Generative AI-Powered Interactive Platform",
+
+        laibDescription:
+            "Co-developed and deployed an interactive sports platform featuring a context-aware AI assistant and personalized sports challenges, winning first place among 26 competing projects at the Nashathon Sports Hackathon.",
+
+        projectContributionLabel:
+            "My Contribution:",
+
+        laibContribution:
+            "Developed the intelligent AI assistant, implemented prompt engineering and LLM integration, and structured AI-generated responses to support personalized interactive experiences.",
+
+        laibImageAlt:
+            "LA’IB AI project cover highlighting the Nashathon first-place achievement",
+
+        firstPlaceWinner:
+            "1st Place Winner",
 
           ragopsType:
         "SDA Agentic AI Engineering Project",
@@ -108,7 +130,7 @@ const translations = {
             "Multi-Agent Retrieval QA Optimizer",
 
         ragopsDescription:
-            "A multi-agent RAGOps system designed to improve the retrieval layer behind RAG-based AI assistants rather than act as a chatbot itself. It monitors retrieval quality, diagnoses Top-K, Query Mismatch, and Chunking Quality issues, proposes targeted optimizations, applies Human-in-the-Loop controls to structural changes, and validates improvements using before-and-after retrieval metrics to support more reliable AI responses.",
+            "Co-developed a multi-agent retrieval optimization system using LangGraph, FAISS, and RAG to diagnose retrieval issues, recommend targeted optimizations, and measure improvement using Recall@K, Precision@K, and MRR.",
 
         ragopsImageAlt:
             "RAGOps Agent overview showing the four-agent retrieval optimization workflow",
@@ -120,7 +142,7 @@ const translations = {
         "AI-Enabled Hospital Crisis Training and Assessment Platform",
 
         crisisDescription:
-        "An intelligent hospital crisis training and assessment platform that enables supervisors to generate emergency scenarios and assessment questions with AI, assign them to staff, and monitor performance. The system automatically scores submitted answers, then uses AI to provide feedback based on each employee’s results.",
+        "An AI-based hospital crisis training platform using GPT-4.1 mini, RAG, and FastAPI to generate emergency scenarios, assign role-based tasks, and automate trainee evaluation and feedback.",
 
         greenCareType:
             "Cooperative Training Project",
@@ -129,7 +151,7 @@ const translations = {
         "AI-Powered Plant Care and Health Assessment Platform",
 
         greenCareDescription:
-        "A sustainability-focused AI platform designed to address limited plant-care knowledge. Users upload a plant image and complete a health assessment covering factors such as lighting, leaf condition, and watering frequency. The platform uses AI and computer vision to identify the plant from the uploaded image, assess its condition, and provide personalized care recommendations based on the user’s inputs, location, and weather data.",
+        "An intelligent plant care platform using MobileNetV2, computer vision, and OpenWeatherMap API for plant identification, wilting risk assessment, and personalized care recommendations based on user inputs and weather data.",
 
         nextrafficType:
             "AI and IoT Bootcamp Project",
@@ -141,6 +163,8 @@ const translations = {
         "A smart traffic and IoT monitoring dashboard built with Cumulocity IoT to track intersections, congestion levels, traffic signal status, weather and road conditions, and real-time alerts for traffic and emergency events.",
 
         viewGitHub: "View on GitHub",
+
+        viewLiveDemo: "Live Demo",
 
         projectGalleryLater:
             "Full gallery coming next",
@@ -173,37 +197,37 @@ const translations = {
         skillsTitle: "Skills and Technologies",
 
         skillsSubtitle:
-        "Technical and professional capabilities developed through AI projects, professional programs, cooperative training, and independent learning.",
+        "Technical and professional capabilities aligned with my current AI engineering portfolio and Master CV.",
 
         aiSkillsTitle:
-        "Artificial Intelligence, Machine Learning, and Agentic AI",
+        "Artificial Intelligence and Machine Learning",
 
         aiSkillsDescription:
-        "AI methods and intelligent workflows applied across machine learning, generative AI, NLP, computer vision, RAG, and multi-agent systems.",
+        "AI methods applied across machine learning, deep learning, generative AI, NLP, computer vision, RAG, agentic AI, and prompt engineering.",
 
         programmingSkillsTitle:
-        "Programming and Data Analysis",
+        "Programming and Data",
 
         programmingSkillsDescription:
-        "Programming languages and data tools used for analysis, data preparation, and AI solution development.",
+        "Programming languages and data libraries used for analysis, data preparation, and AI solution development.",
 
         backendSkillsTitle:
-        "Backend Development and Data Systems",
+        "AI Development and Backend",
 
         backendSkillsDescription:
-        "Backend technologies used to build REST APIs, integrate AI capabilities into applications, and manage structured data.",
+        "Technologies used for LLM integration, retrieval systems, API development, backend integration, and structured data.",
 
         toolsSkillsTitle:
-        "AI Frameworks, Development Tools, and IoT",
+        "Development Tools and Deployment",
 
         toolsSkillsDescription:
-        "Frameworks and tools used for agentic AI workflows, vector retrieval, experimentation, observability, version control, interfaces, and IoT monitoring.",
+        "Tools used for version control, collaborative development, experimentation, and application deployment.",
 
         professionalSkillsTitle:
             "Professional Skills",
 
         professionalSkillsDescription:
-        "Professional skills that support structured problem solving, clear technical documentation, effective collaboration, and reliable project delivery.",
+        "Professional skills supporting analytical problem solving, effective teamwork, clear communication, and reliable project delivery.",
 
         problemSolving:
             "Problem Solving",
@@ -219,6 +243,30 @@ const translations = {
 
         technicalDocumentation:
             "Technical Documentation",
+
+        awardsLabel:
+            "Recognition",
+
+        awardsTitle:
+            "Awards & Achievements",
+
+        awardsSubtitle:
+            "Recognition for building practical AI solutions and delivering high-impact work in competitive innovation environments.",
+
+        nashathonAwardTitle:
+            "1st Place Winner – Nashathon Sports Hackathon",
+
+        awardProjectLabel:
+            "Project",
+
+        nashathonAwardDescription:
+            "Awarded first place among 26 competing projects for LA’IB AI, an interactive Generative AI-powered sports platform.",
+
+        nashathonOrganizer:
+            "Nashat Association for Community Sports",
+
+        nashathonDate:
+            "December 2026",
 
         navExperience: "Experience",
 
@@ -321,6 +369,18 @@ const translations = {
 
         certificationsSubtitle:
         "Selected certifications, completed coursework, and professional training across artificial intelligence, cloud computing, data analytics, IoT, and machine learning.",
+
+        awardCategory:
+            "Award",
+
+        nashathonCertificateTitle:
+            "First Place Winner – Nashathon Sports Hackathon",
+
+        nashathonIssuer:
+            "Nashat Association for Community Sports",
+
+        nashathonCompletedDate:
+            "Awarded December 2026",
 
         agenticAiCategory:
             "Agentic AI",
@@ -449,7 +509,7 @@ const translations = {
         "Let’s connect and explore opportunities",
 
         contactDescription:
-        "I’m open to graduate and entry-level opportunities in AI engineering, machine learning, data analysis, and AI application development.",
+        "I’m open to graduate and entry-level opportunities in AI engineering, generative AI, machine learning, RAG, and AI application development.",
 
         contactAvailability:
         "Available across Saudi Arabia and willing to relocate",
@@ -467,7 +527,7 @@ const translations = {
             "GitHub",
 
        footerDescription:
-        "AI Engineer focused on practical AI, machine learning, and data-driven applications.",
+        "AI Engineer focused on practical Generative AI, RAG, Agentic AI, and intelligent applications.",
 
         footerNavigationTitle:
             "Navigation",
@@ -502,7 +562,7 @@ const translations = {
         role: "مهندسة ذكاء اصطناعي",
 
         heroDescription:
-        "خريجة ذكاء اصطناعي بخبرة تطبيقية في تعلم الآلة، والذكاء الاصطناعي التوليدي، والاسترجاع المعزز بالتوليد (RAG)، والرؤية الحاسوبية، والذكاء الاصطناعي الوكيل، مع خبرة في بناء تطبيقات وسير عمل ذكية.",
+        "خريجة ذكاء اصطناعي بمرتبة الشرف الأولى وخبرة تطبيقية في تعلم الآلة والذكاء الاصطناعي التوليدي وRAG والرؤية الحاسوبية والذكاء الاصطناعي الوكيل. أكملت معسكر هندسة الذكاء الاصطناعي الوكيل لدى الأكاديمية السعودية الرقمية، وفاز مشروع لَعِب AI بالمركز الأول في هاكثون نشاطثون الرياضي.",
         viewProjects: "استعراض المشاريع",
 
         downloadCV: "تحميل السيرة الذاتية",
@@ -525,6 +585,7 @@ const translations = {
         navHome: "الرئيسية",
         navAbout: "نبذة عني",
         navProjects: "المشاريع",
+        navAwards: "الجوائز",
         navSkills: "المهارات",
         navContact: "التواصل",
 
@@ -534,18 +595,18 @@ const translations = {
         aboutSubtitle:
         "نظرة على خلفيتي الأكاديمية وخبرتي التقنية وتوجهي المهني.",
         aboutHeadline:
-        "أبني أنظمة ذكاء اصطناعي عملية من النماذج الذكية إلى التطبيقات الفعلية",
+        "أبني أنظمة ذكاء اصطناعي عملية ذات أثر قابل للقياس",
 
         aboutParagraphOne:
-        "خريجة بكالوريوس الذكاء الاصطناعي من جامعة حائل بمرتبة الشرف الأولى ومعدل 3.907 من 4.00. تشمل خبرتي التطبيقية تعلم الآلة، والذكاء الاصطناعي التوليدي، ومعالجة اللغة الطبيعية، والرؤية الحاسوبية، والاسترجاع المعزز بالتوليد (RAG)، والذكاء الاصطناعي الوكيل، وتطوير تطبيقات الذكاء الاصطناعي العملية.",
+        "خريجة بكالوريوس الذكاء الاصطناعي من جامعة حائل بمرتبة الشرف الأولى ومعدل 3.907 من 4.00. تشمل خبرتي التطبيقية تعلم الآلة والذكاء الاصطناعي التوليدي ومعالجة اللغة الطبيعية والرؤية الحاسوبية وRAG والذكاء الاصطناعي الوكيل وربط أنظمة الذكاء الاصطناعي بالخدمات الخلفية.",
 
         aboutParagraphTwo:
-        "يتضمن ملف مشاريعي RAGOps Agent، وهو نظام متعدد الوكلاء لمراقبة جودة الاسترجاع في أنظمة RAG وتحسينها، بالإضافة إلى منصة لتدريب المستشفيات على الأزمات بالذكاء الاصطناعي، ومنصة ذكية للعناية بالنباتات، ولوحة لمراقبة الحركة المرورية باستخدام إنترنت الأشياء. ومن خلال هذه المشاريع، اكتسبت خبرة في تقييم الاسترجاع، وسير العمل الذكية، وربط أنظمة الذكاء الاصطناعي بالخدمات الخلفية، وحل المشكلات بالاعتماد على البيانات، والعمل ضمن فرق تطوير تقنية.",
+        "أكملت معسكر هندسة الذكاء الاصطناعي الوكيل لدى الأكاديمية السعودية الرقمية وساهمت في تطوير RAGOps Agent لتقييم وتحسين الاسترجاع. وفي ديسمبر 2026 فاز مشروع لَعِب AI بالمركز الأول من بين 26 مشروعًا مشاركًا في هاكثون نشاطثون الرياضي. كما يشمل ملف أعمالي CrisisTrainer وGreen Care Platform.",
 
         careerFocusLabel: "التوجه المهني",
 
         careerFocusValue:
-        "هندسة الذكاء الاصطناعي، وتعلم الآلة، وRAG، والذكاء الاصطناعي الوكيل",
+        "هندسة الذكاء الاصطناعي، والذكاء الاصطناعي التوليدي، وRAG، والذكاء الاصطناعي الوكيل",
 
         degreeLabel: "المؤهل",
         degreeValue: "بكالوريوس في الذكاء الاصطناعي",
@@ -583,7 +644,28 @@ const translations = {
         projectsTitle: "المشاريع المميزة",
 
         projectsSubtitle:
-        "مجموعة مختارة من مشاريع الذكاء الاصطناعي والذكاء الاصطناعي الوكيل وتعلم الآلة وتطوير الأنظمة الخلفية وRAG وإنترنت الأشياء، أُنجزت من خلال الدراسة الأكاديمية والتدريب التعاوني والبرامج المهنية.",
+        "مشاريع مختارة في الذكاء الاصطناعي التوليدي والذكاء الاصطناعي الوكيل وأنظمة الاسترجاع والرؤية الحاسوبية وتطوير الأنظمة الخلفية ومشاريع الهاكثونات الفائزة.",
+
+        laibType:
+            "مشروع هاكثون نشاطثون",
+
+        laibSubtitle:
+            "منصة تفاعلية مدعومة بالذكاء الاصطناعي التوليدي",
+
+        laibDescription:
+            "ساهمت في تطوير ونشر منصة رياضية تفاعلية تتضمن مساعدًا ذكيًا واعيًا بالسياق وتحديات رياضية مخصصة، وفاز المشروع بالمركز الأول من بين 26 مشروعًا مشاركًا في هاكثون نشاطثون الرياضي.",
+
+        projectContributionLabel:
+            "مساهمتي:",
+
+        laibContribution:
+            "طورت المساعد الذكي، وطبقت هندسة الأوامر ودمج النموذج اللغوي، ونظمت الاستجابات المولدة بالذكاء الاصطناعي لدعم تجارب تفاعلية مخصصة.",
+
+        laibImageAlt:
+            "غلاف مشروع لَعِب AI مع إبراز الفوز بالمركز الأول في نشاطثون",
+
+        firstPlaceWinner:
+            "الفائز بالمركز الأول",
 
         ragopsType:
             "مشروع برنامج هندسة الذكاء الاصطناعي الوكيل – SDA",
@@ -592,7 +674,7 @@ const translations = {
             "نظام متعدد الوكلاء لتحسين جودة الاسترجاع في أنظمة RAG",
 
         ragopsDescription:
-            "نظام RAGOps متعدد الوكلاء صُمم لتحسين طبقة الاسترجاع التي تعتمد عليها مساعدات الذكاء الاصطناعي المبنية على RAG، وليس ليكون روبوت محادثة بحد ذاته. يراقب جودة الاسترجاع، ويشخّص مشكلات Top-K وQuery Mismatch وChunking Quality، ويقترح تحسينات مستهدفة، ويطبق ضوابط Human-in-the-Loop على التغييرات الهيكلية، ثم يقارن أداء الاسترجاع قبل التحسين وبعده لدعم استجابات ذكاء اصطناعي أكثر موثوقية.",
+            "ساهمت في تطوير نظام متعدد الوكلاء لتحسين الاسترجاع باستخدام LangGraph وFAISS وRAG لتشخيص مشكلات الاسترجاع واقتراح تحسينات مستهدفة وقياس التحسن باستخدام Recall@K وPrecision@K وMRR.",
 
         ragopsImageAlt:
             "نظرة عامة على RAGOps Agent توضح سير عمل تحسين الاسترجاع باستخدام أربعة وكلاء",
@@ -603,7 +685,7 @@ const translations = {
         "منصة مدعومة بالذكاء الاصطناعي لتدريب المستشفيات على الأزمات وتقييم الأداء",
 
         crisisDescription:
-        "منصة ذكية لتدريب المستشفيات على الأزمات وتقييم الأداء، تمكّن المشرفين من توليد سيناريوهات طوارئ وأسئلة تقييم بالذكاء الاصطناعي، وإسنادها للموظفين، ومتابعة أدائهم. يحتسب النظام درجات الإجابات تلقائيًا، ثم يقدم الذكاء الاصطناعي ملاحظات مبنية على نتائج كل موظف.",
+        "منصة لتدريب المستشفيات على الأزمات باستخدام GPT-4.1 mini وRAG وFastAPI لتوليد سيناريوهات الطوارئ وإسناد المهام حسب الأدوار وأتمتة تقييم المتدربين وتقديم الملاحظات.",
 
         greenCareType:
             "مشروع التدريب التعاوني",
@@ -612,7 +694,7 @@ const translations = {
         "منصة مدعومة بالذكاء الاصطناعي للعناية بالنباتات وتقييم صحتها",
 
         greenCareDescription:
-        "منصة مدعومة بالذكاء الاصطناعي تركز على الاستدامة وتهدف إلى معالجة نقص المعرفة بأساليب العناية بالنباتات. يرفع المستخدم صورة للنبات ويجيب عن أسئلة لتقييم حالته، مثل الإضاءة وحالة الأوراق وعدد مرات الري. تستخدم المنصة الذكاء الاصطناعي والرؤية الحاسوبية للتعرف على النبات من الصورة المرفوعة، وتقييم حالته، ثم تقديم توصيات عناية مخصصة استنادًا إلى مدخلات المستخدم وموقعه وبيانات الطقس.",
+        "منصة ذكية للعناية بالنباتات تستخدم MobileNetV2 والرؤية الحاسوبية وOpenWeatherMap API للتعرف على النباتات وتقييم خطر الذبول وتقديم توصيات عناية مخصصة بناءً على مدخلات المستخدم وبيانات الطقس.",
 
         nextrafficType:
             "مشروع معسكر الذكاء الاصطناعي وإنترنت الأشياء",
@@ -624,6 +706,8 @@ const translations = {
         "لوحة ذكية لمراقبة الحركة المرورية وإنترنت الأشياء، مطورة باستخدام Cumulocity IoT لمتابعة التقاطعات ومستويات الازدحام وحالة الإشارات المرورية والطقس وظروف الطريق، وعرض تنبيهات فورية للأحداث المرورية وحالات الطوارئ.",
 
         viewGitHub: "عرض المشروع على GitHub",
+
+        viewLiveDemo: "عرض الموقع",
 
         projectGalleryLater:
             "سنضيف معرض الصور كاملًا في الخطوة التالية",
@@ -656,37 +740,37 @@ const translations = {
         skillsTitle: "المهارات والتقنيات",
 
         skillsSubtitle:
-        "قدرات تقنية ومهنية طورتها من خلال مشاريع الذكاء الاصطناعي والبرامج المهنية والتدريب التعاوني والتعلم المستقل.",
+        "قدرات تقنية ومهنية متوافقة مع ملف أعمالي الحالي والسيرة الذاتية المعتمدة.",
 
         aiSkillsTitle:
-        "الذكاء الاصطناعي وتعلم الآلة والذكاء الاصطناعي الوكيل",
+        "الذكاء الاصطناعي وتعلم الآلة",
 
         aiSkillsDescription:
-        "أساليب وسير عمل ذكية طبقتها في تعلم الآلة، والذكاء الاصطناعي التوليدي، ومعالجة اللغة الطبيعية، والرؤية الحاسوبية، وRAG، والأنظمة متعددة الوكلاء.",
+        "أساليب طبقتها في تعلم الآلة والتعلم العميق والذكاء الاصطناعي التوليدي ومعالجة اللغة الطبيعية والرؤية الحاسوبية وRAG والذكاء الاصطناعي الوكيل وهندسة الأوامر.",
 
         programmingSkillsTitle:
-        "البرمجة وتحليل البيانات",
+        "البرمجة والبيانات",
 
         programmingSkillsDescription:
-        "لغات برمجية وأدوات بيانات استخدمتها في التحليل، وإعداد البيانات، وتطوير حلول الذكاء الاصطناعي.",
+        "لغات برمجة ومكتبات بيانات استخدمتها في التحليل وإعداد البيانات وتطوير حلول الذكاء الاصطناعي.",
 
         backendSkillsTitle:
-        "تطوير الأنظمة الخلفية وأنظمة البيانات",
+        "تطوير الذكاء الاصطناعي والأنظمة الخلفية",
 
         backendSkillsDescription:
-        "تقنيات خلفية استخدمتها لبناء واجهات REST API، ودمج قدرات الذكاء الاصطناعي في التطبيقات، وإدارة البيانات المنظمة.",
+        "تقنيات استخدمتها لدمج النماذج اللغوية وأنظمة الاسترجاع وتطوير واجهات API وربط الذكاء الاصطناعي بالأنظمة الخلفية والبيانات المنظمة.",
 
         toolsSkillsTitle:
-        "أطر الذكاء الاصطناعي وأدوات التطوير وإنترنت الأشياء",
+        "أدوات التطوير والنشر",
 
         toolsSkillsDescription:
-        "أطر وأدوات استخدمتها في سير عمل الذكاء الاصطناعي الوكيل، والاسترجاع المتجهي، والتجارب البرمجية، والمراقبة، وإدارة الإصدارات، والواجهات، ومراقبة إنترنت الأشياء.",
+        "أدوات استخدمتها لإدارة الإصدارات والتطوير التعاوني والتجارب ونشر التطبيقات.",
 
         professionalSkillsTitle:
             "المهارات المهنية",
 
         professionalSkillsDescription:
-        "مهارات مهنية تدعم حل المشكلات بصورة منظمة، والتوثيق التقني الواضح، والتعاون الفعّال، وإنجاز المشاريع بجودة وموثوقية.",
+        "مهارات مهنية تدعم التفكير التحليلي وحل المشكلات والعمل الجماعي والتواصل الفعّال وإنجاز المشاريع بموثوقية.",
 
         problemSolving:
             "حل المشكلات",
@@ -702,6 +786,30 @@ const translations = {
 
         technicalDocumentation:
             "التوثيق التقني",
+
+        awardsLabel:
+            "التقدير والإنجاز",
+
+        awardsTitle:
+            "الجوائز والإنجازات",
+
+        awardsSubtitle:
+            "تكريم لإنجازات عملية في تطوير حلول الذكاء الاصطناعي والمنافسات الابتكارية.",
+
+        nashathonAwardTitle:
+            "الفوز بالمركز الأول – هاكثون نشاطثون الرياضي",
+
+        awardProjectLabel:
+            "المشروع",
+
+        nashathonAwardDescription:
+            "الفوز بالمركز الأول من بين 26 مشروعًا مشاركًا عن مشروع لَعِب AI، وهي منصة رياضية تفاعلية مدعومة بالذكاء الاصطناعي التوليدي.",
+
+        nashathonOrganizer:
+            "جمعية نشاط للرياضة المجتمعية",
+
+        nashathonDate:
+            "ديسمبر 2026",
 
         navExperience: "الخبرات",
 
@@ -805,6 +913,18 @@ const translations = {
 
         certificationsSubtitle:
         "مجموعة مختارة من الشهادات والدورات المكتملة والبرامج التدريبية المهنية في الذكاء الاصطناعي والحوسبة السحابية وتحليل البيانات وإنترنت الأشياء وتعلم الآلة.",
+
+        awardCategory:
+            "جائزة",
+
+        nashathonCertificateTitle:
+            "الفائز بالمركز الأول – هاكثون نشاطثون الرياضي",
+
+        nashathonIssuer:
+            "جمعية نشاط للرياضة المجتمعية",
+
+        nashathonCompletedDate:
+            "ديسمبر 2026",
 
         agenticAiCategory:
             "الذكاء الاصطناعي الوكيل",
@@ -933,7 +1053,7 @@ const translations = {
         "لنتواصل ونستكشف الفرص المهنية",
 
         contactDescription:
-        "متاحة لبرامج الخريجين والفرص الوظيفية للمستوى المبتدئ في هندسة الذكاء الاصطناعي، وتعلم الآلة، وتحليل البيانات، وتطوير تطبيقات الذكاء الاصطناعي.",
+        "متاحة لبرامج الخريجين والفرص الوظيفية للمستوى المبتدئ في هندسة الذكاء الاصطناعي والذكاء الاصطناعي التوليدي وتعلم الآلة وRAG وتطوير تطبيقات الذكاء الاصطناعي.",
 
         contactAvailability:
         "متاحة للفرص في مختلف مناطق المملكة ومستعدة للانتقال",
@@ -951,7 +1071,7 @@ const translations = {
             "قيت هب",
 
          footerDescription:
-    "مهندسة ذكاء اصطناعي أركز على الحلول العملية، وتعلم الآلة، والتطبيقات القائمة على البيانات.",
+    "مهندسة ذكاء اصطناعي أركز على الذكاء الاصطناعي التوليدي وRAG والذكاء الاصطناعي الوكيل والتطبيقات الذكية العملية.",
     
         footerNavigationTitle:
             "التنقل",
@@ -2445,7 +2565,7 @@ window.addEventListener(
     "resize",
     function () {
 
-        if (window.innerWidth > 1050) {
+        if (window.innerWidth > 1180) {
             closeMobileMenu();
         }
     }
