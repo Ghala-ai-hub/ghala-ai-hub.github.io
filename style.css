@@ -1247,6 +1247,12 @@ html[dir="rtl"] .education-year span {
     transform: scale(1.035);
 }
 
+.laib-project-image {
+    object-fit: contain;
+    object-position: center;
+    background-color: #080b15;
+}
+
 .project-image-wrapper::after {
     content: "";
 
