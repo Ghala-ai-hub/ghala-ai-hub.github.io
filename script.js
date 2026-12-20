@@ -263,7 +263,7 @@ const translations = {
             "Awarded first place among 26 competing projects for LA’IB AI, an interactive Generative AI-powered sports platform.",
 
         nashathonOrganizer:
-            "Nashat Association for Community Sports",
+            "Nashat Sports Association",
 
         nashathonDate:
             "December 2026",
@@ -377,7 +377,7 @@ const translations = {
             "First Place Winner – Nashathon Sports Hackathon",
 
         nashathonIssuer:
-            "Nashat Association for Community Sports",
+            "Nashat Sports Association",
 
         nashathonCompletedDate:
             "Awarded December 2026",
